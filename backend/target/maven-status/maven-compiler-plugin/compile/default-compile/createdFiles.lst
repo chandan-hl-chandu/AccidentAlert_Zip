@@ -1,0 +1,4 @@
+com\example\accident\AccidentController.class
+com\example\accident\AccidentBackendApplication.class
+com\example\accident\AccidentRepository.class
+com\example\accident\Accident.class
